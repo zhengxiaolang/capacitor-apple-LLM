@@ -1,0 +1,1 @@
+{"version":3,"file":"plugin.cjs.js","sources":["esm/index.js"],"sourcesContent":["import { registerPlugin } from '@capacitor/core';\nexport const AppleLLM = registerPlugin('AppleLLM');\nexport * from './definitions';\n//# sourceMappingURL=index.js.map"],"names":["registerPlugin"],"mappings":";;;;AACY,MAAC,QAAQ,GAAGA,mBAAc,CAAC,UAAU;;;;"}
