@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
   s.ios.deployment_target  = '18.0'
   s.swift_version = '5.0'
   s.dependency 'Capacitor'
-  s.frameworks = 'FoundationModels'
+  s.frameworks = 'FoundationModels', 'Speech', 'AVFoundation'
 end
 
 

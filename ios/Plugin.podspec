@@ -10,8 +10,8 @@ Pod::Spec.new do |s|
   s.ios.deployment_target  = '18.0'
   s.swift_version = '5.0'
   s.dependency 'Capacitor'
-  # FoundationModels is an Apple system framework on iOS 26+
-  s.frameworks = 'FoundationModels'
+  # System frameworks
+  s.frameworks = 'FoundationModels', 'Speech', 'AVFoundation'
 end
 
 
